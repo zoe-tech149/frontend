@@ -1,7 +1,2 @@
-function printMessage() {
-  console.log("This is a reusable function.")
-}
+// Arguments
 
-printMessage();
-printMessage();
-printMessage();
