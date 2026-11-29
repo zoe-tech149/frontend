@@ -4,8 +4,19 @@ body {
 
 h1{
   text-align: center;
+  font-size: 36px;
+  text-decoration: underline;
 }
-
 .welcome {
   text-align: center;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 24px;
+  color: #948363;
+}
+
+.dish-name {
+  color: #2e1e08;
 }
