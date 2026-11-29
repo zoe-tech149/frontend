@@ -1,0 +1,25 @@
+div {
+  padding: 20px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.header {
+  color: #FFFFFF;
+  background-color: #1A1A4E;
+}
+        
+.abstract {
+  color: #FFFFCC;
+  background-color: #BF2130;
+}
+        
+.landscape {
+  color: #F5F5F5;
+  background-color: #228B22;
+}
+        
+.portrait {
+  color: #3A2703;
+  background-color: #D4AF37;
+}
