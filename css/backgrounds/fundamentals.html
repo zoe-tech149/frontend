@@ -7,30 +7,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-    <title>Background-color</title>
+    <title>Nested Background Colors</title>
 
-    <style>
-      h1 {
-        background-color: yellow;
-      }
-      p {
-        background-color: #00FF00;
-      }
-      div {
-        background-color: rgb(255, 0, 255);
-      }
+      <style>
+        div{
+            padding: 20px;
+        }
+        
+        #container {
+          background-color: #F0F0F0;
+        }
+        .box {
+          background-color: rgb(173, 216, 230);
+        }
+        .inner-box {
+          background-color: tomato;
+        }
     </style>
     
   </head>
   
   <body>
     
-    <h1>Level 1 Heading</h1>
-
-    <p>Paragraph</p>
-
-    <div>Division</div>
+    <div id="container">
+        This is the container div
+        <div class="box">
+            This is the box div
+            <div class="inner-box">
+                This is the inner box div
+            </div>
+        </div>
+    </div>
     
   </body>
   
 </html>
+
