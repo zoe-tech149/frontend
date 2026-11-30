@@ -8,3 +8,6 @@ function  findMax (n1, n2, n3) {
   }
 }
 
+let maxNumber = findMax(3, 5, 2);
+console.log(maxNumber);
+
