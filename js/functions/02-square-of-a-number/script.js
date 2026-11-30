@@ -5,6 +5,6 @@ function square(n) {
 }
 
 let result = square(number);
-console.log (result)
+console.log (result);
 
 
