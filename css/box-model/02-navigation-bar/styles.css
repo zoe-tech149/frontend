@@ -1,0 +1,15 @@
+.navbar {
+  background-color: #333;
+  color: white;
+  display: flex
+}
+        
+div {
+  border: 1px solid white;
+  margin: 5px;
+}
+        
+.nav-button {
+  background-color: #4CAF50;
+}
+        
