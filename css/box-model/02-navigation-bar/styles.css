@@ -12,4 +12,7 @@ div {
 .nav-button {
   background-color: #4CAF50;
 }
-        
+
+.nav-item {
+  padding: 15px;
+}
