@@ -16,3 +16,7 @@ div {
 .nav-item {
   padding: 15px;
 }
+
+.nav-logo {
+  padding: 10px 20px 10px 5px;
+}
