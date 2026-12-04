@@ -3,33 +3,6 @@ div {
   margin: 15px;
 }
 
-.padding-top {
-  padding-top: 8px;
-}
-
-.padding-right {
-  padding-right: 8px;
-}
-
-.padding-bottom {
-  padding-bottom: 8px;
-}
-
-.padding-left {
-  padding-left: 8px;
-}
-
-.single-value {
-  padding: 8px;
-}
-
-.two-value {
-  padding: 8px 10px;
-}
-
-.four-value {
-  padding: 8px 10px 12px 14px;
-}
 
 
 
