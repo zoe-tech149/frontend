@@ -9,3 +9,5 @@ function sigma(n) {
   return sum;
   
 }
+
+console.log(sigma(5));
