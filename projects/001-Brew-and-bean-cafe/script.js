@@ -83,3 +83,6 @@ const items = [
 
 const menuItems = document.querySelector(".menu-items");
 
+for (let i = 0; i < items.length; i++) {
+  let item = items[i];
+}
