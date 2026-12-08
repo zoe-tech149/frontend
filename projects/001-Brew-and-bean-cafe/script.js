@@ -1,4 +1,4 @@
-const menuItems = [
+const items = [
   {
     "itemId": "COF001",
     "name": "Classic Cappuccino",
@@ -81,4 +81,5 @@ const menuItems = [
   }
 ]
 
+const menuItems = document.querySelector(".menu-items");
 
