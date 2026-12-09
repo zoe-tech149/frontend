@@ -1,6 +1,6 @@
-const items = [
+const products = [
   {
-    "itemId": "COF001",
+    "productId": "COF001",
     "name": "Classic Cappuccino",
     "image": "images/cappuccino.jpg",
     "description": "Rich espresso topped with steamed milk and a delicate layer of milk foam.",
@@ -10,7 +10,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "COF002",
+    "productId": "COF002",
     "name": "Vanilla Latte",
     "image": "images/vanilla-latte.jpg",
     "description": "Smooth espresso blended with steamed milk and a hint of vanilla sweetness.",
@@ -20,7 +20,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "COF003",
+    "productId": "COF003",
     "name": "Americano",
     "image": "images/americano.jpg",
     "description": "A bold espresso diluted with hot water for a smooth and balanced coffee.",
@@ -30,7 +30,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "TEA001",
+    "productId": "TEA001",
     "name": "English Breakfast Tea",
     "image": "images/english-breakfast.jpg",
     "description": "A traditional black tea with a full-bodied flavour and refreshing finish.",
@@ -40,7 +40,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "TEA002",
+    "productId": "TEA002",
     "name": "Chamomile Herbal Tea",
     "image": "images/chamomile-tea.jpg",
     "description": "A gentle caffeine-free herbal infusion with delicate floral notes.",
@@ -50,7 +50,7 @@ const items = [
     "available": false
   },
   {
-    "itemId": "PAS001",
+    "productId": "PAS001",
     "name": "Butter Croissant",
     "image": "images/croissant.jpg",
     "description": "A golden, flaky pastry baked with layers of rich butter.",
@@ -60,7 +60,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "PAS002",
+    "productId": "PAS002",
     "name": "Blueberry Muffin",
     "image": "images/blueberry-muffin.jpg",
     "description": "A soft, freshly baked muffin filled with juicy blueberries.",
@@ -70,7 +70,7 @@ const items = [
     "available": true
   },
   {
-    "itemId": "PAS003",
+    "productId": "PAS003",
     "name": "Chocolate Danish",
     "image": "images/chocolate-danish.jpg",
     "description": "A buttery, flaky Danish pastry filled with smooth chocolate.",
@@ -81,8 +81,22 @@ const items = [
   }
 ]
 
-const menuItems = document.querySelector(".menu-items");
+const menuProducts = document.querySelector(".menu-products");
 
-for (let i = 0; i < items.length; i++) {
-  let item = items[i];
+let productCard = "";
+
+for (let i = 0; i < products.length; i++) {
+  
+  let product = products[i];    
+
+  productCard += `
+    <article class="product-card">
+      <img src="${product.image}" alt="${product.name}">
+      <h3>${product.name}</h3>
+      <p>R${product.price}</p>
+      <p>${product.description}</p>
+    </article>
+  `;    
 }
+
+menuProducts.innerHTML = productCard;
