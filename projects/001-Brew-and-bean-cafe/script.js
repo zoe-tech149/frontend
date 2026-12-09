@@ -85,18 +85,28 @@ const menuProducts = document.querySelector(".menu-products");
 
 let productCard = "";
 
+let availabilityLabel;
+
 for (let i = 0; i < products.length; i++) {
   
   let product = products[i];    
 
+  if (product.available === true) {
+    availabilityLabel = "available";
+  } else {
+    availabilityLabel = "Currently unavailable";
+  }
+  
   productCard += `
     <article class="product-card">
       <img src="${product.image}" alt="${product.name}">
       <h3>${product.name}</h3>
       <p>R${product.price}</p>
+      <p>${availabilityLabel}</p>
       <p>${product.description}</p>
     </article>
-  `;    
+  `;
+
 }
 
 menuProducts.innerHTML = productCard;
