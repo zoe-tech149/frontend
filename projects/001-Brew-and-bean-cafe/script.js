@@ -20,7 +20,7 @@ const products = [
     "available": true
   },
   {
-    "productI": "COF003",
+    "productId": "COF003",
     "name": "Americano",
     "image": "images/americano.jpg",
     "description": "A bold espresso diluted with hot water for a smooth and balanced coffee.",
