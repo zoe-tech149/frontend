@@ -20,7 +20,7 @@ const products = [
     "available": true
   },
   {
-    "productId": "COF003",
+    "productI": "COF003",
     "name": "Americano",
     "image": "images/americano.jpg",
     "description": "A bold espresso diluted with hot water for a smooth and balanced coffee.",
@@ -83,13 +83,17 @@ const products = [
 
 const menuProducts = document.querySelector(".menu-products");
 
+function renderProducts() {
+
 let productCard = "";
 
-let availabilityLabel;
+menuProducts.innerHTML = "";
 
 for (let i = 0; i < products.length; i++) {
   
-  let product = products[i];    
+  let product = products[i]; 
+
+  let availabilityLabel;
 
   if (product.available === true) {
     availabilityLabel = "available";
@@ -110,3 +114,8 @@ for (let i = 0; i < products.length; i++) {
 }
 
 menuProducts.innerHTML = productCard;
+
+}
+
+renderProducts();
+renderProducts();
