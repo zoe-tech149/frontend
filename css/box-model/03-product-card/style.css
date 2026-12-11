@@ -1,0 +1,11 @@
+.product {
+  border: 2px solid red;
+  padding: 20px;
+  margin: 30px;
+}
+      
+p {
+  border-bottom: 1px dashed gray;
+  padding: 10px;
+  margin-bottom: 15px;
+}
