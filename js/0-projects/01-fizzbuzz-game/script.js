@@ -1,16 +1,28 @@
+let num = 3;
+
 console.log("Welcome to FizzBuzz!");
 
-function fizzBuzz(num) {
-
-  if (num % 3 === 0 && num % 7 === 0) {
-    return "FizzBuzz";
-  } else if (num % 3 === 0) {
-    return "Fizz"
-  } else if (num % 7 === 0) {
-    return "Buzz"
-  } else {
-    return String(num);
-  }
+function fizzBuzz(number) {
+  
+    let result = "";
+  
+    if (number % 3 === 0) {
+        result += "Fizz";
+    }
+    if (number % 7 === 0) {
+        result += "Buzz";
+    }
+    if (result === "") {
+        result = String(number);
+        if (result.includes("3")) {
+            result = "Almost Fizz"
+        }
+    }
+  
+    return result;
 }
 
-console.log(fizzBuzz(3));
+for (let i = 1; i <= num; i++) {
+    console.log(fizzBuzz(i));
+}
+
