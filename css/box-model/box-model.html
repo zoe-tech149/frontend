@@ -7,39 +7,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Box Model</title>
+    <title>Box Model | Border</title>
 
     <link rel="stylesheet" href="box-model.css"/>
+
+    <style>
+      .friday {
+        border: 3px solid black;
+      }
+      .saturday{
+        border: 4px dashed blue;
+      }
+      .sunday {
+        border: 5px dotted green;
+      }
+    </style>
     
   </head>
   
   <body>
 
-    <h1>Margin</h1>
+    <div class="friday">
+        <h3>Friday</h3>
+        <p>7:00 PM - The Inception</p>
+    </div>
+    <div class="saturday">
+        <h3>Saturday</h3>
+        <p>8:00 PM - The Matrix</p>
+    </div>
+    <div class="sunday">
+        <h3>Sunday</h3>
+        <p>9:00 PM - Interstellar</p>
+    </div>
 
-    <!-- default margin -->
-
-    <div class="default">Default margin</div>
-
-    <!-- Individual margin properties -->
-    
-    <div class="margin-top">Margin top</div>
-    <div class="margin-right">Margin right </div>
-    <div class="margin-bottom">Margin bottom</div>
-    <div class="margin-left">Margin left</div>
-
-    <!-- single-value shorthand -->
-
-    <div class="single-value">Single-value margin </div>
-
-    <!-- two-value shorthand -->
-
-    <div class="two-value">Two-value margin</div>
-
-    <!-- four-value shorthand -->
-
-    <div class="four-value">Four-value margin</div>
-  
   </body>
   
 </html>
