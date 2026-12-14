@@ -1,3 +1,3 @@
-let shoppingList = ["bread", "eggs", "milk", "butter"];
+let favoriteColors = ["red", "blue", "green", "yellow"];
 
-console.log(shoppingList);
+console.log(favoriteColors);
