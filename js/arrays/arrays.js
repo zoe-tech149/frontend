@@ -1,7 +1,5 @@
-function values(arr) {
-    for (let i = 0; i < arr.length; i++) {
-        console.log(arr[i]);
-    }
+function firstAndLast(arr) {
+    return arr[0] + arr[arr.length - 1];
 }
 
-values([1, 2, 3]);
+console.log(firstAndLast([1, 2, 3]));
