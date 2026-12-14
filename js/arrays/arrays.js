@@ -1,5 +1,4 @@
-let myArray = [1, 2, "three", true];
+let items = ["a", "b", "c"];
+items.length;
 
-let length = myArray.length;
-
-console.log(length); //4
+console.log(items.length); // 3
