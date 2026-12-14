@@ -1,4 +1,3 @@
-let items = ["a", "b", "c"];
-items.length;
+let shoppingList = ["bread", "eggs", "milk", "butter"];
 
-console.log(items.length); // 3
+console.log(shoppingList);
