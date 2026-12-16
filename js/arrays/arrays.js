@@ -1,9 +1,8 @@
-// Methods|push
+// Methods|pop
 
-let fruits = ["apple", "banana", "cherry"];
+let numbers = [1, 2, 3, 4, 5];
+let lastElement = numbers.pop();
 
-fruits.push("strawberry");
+console.log(numbers); // [ 1, 2, 3, 4 ]
+console.log(lastElement); // 5
 
-console.log(fruits);
-
-// [ 'apple', 'banana', 'cherry', 'strawberry' ]
