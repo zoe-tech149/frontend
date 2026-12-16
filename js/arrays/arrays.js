@@ -1,7 +1,7 @@
-// Methods|shift
+// Methods|unshift
 
 let numbers = [1, 2, 3, 4, 5];
-let firstElement = numbers.shift();
 
-console.log(numbers); // [2, 3, 4, 5]
-console.log(firstElement); // 1
+numbers.unshift(0);
+
+console.log(numbers); // [0, 1, 2, 3, 4, 5]
