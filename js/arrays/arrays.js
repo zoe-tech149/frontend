@@ -1,8 +1,7 @@
-// Methods|pop
+// Methods|shift
 
 let numbers = [1, 2, 3, 4, 5];
-let lastElement = numbers.pop();
+let firstElement = numbers.shift();
 
-console.log(numbers); // [ 1, 2, 3, 4 ]
-console.log(lastElement); // 5
-
+console.log(numbers); // [2, 3, 4, 5]
+console.log(firstElement); // 1
