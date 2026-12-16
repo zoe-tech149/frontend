@@ -1,5 +1,9 @@
-// Modifying array elements
+// Methods|push
 
-let myArray = ["apple", "banana", "cherry"];
-myArray[1] = "orange";
-console.log(myArray); // [ 'apple', 'orange', 'cherry' ]
+let fruits = ["apple", "banana", "cherry"];
+
+fruits.push("strawberry");
+
+console.log(fruits);
+
+// [ 'apple', 'banana', 'cherry', 'strawberry' ]
