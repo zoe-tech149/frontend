@@ -1,5 +1,4 @@
-function firstAndLast(arr) {
-    return arr[0] + arr[arr.length - 1];
-}
+// Modifying array elements
 
-console.log(firstAndLast([1, 2, 3]));
+let myArray = ["apple", "banana", "cherry"];
+console.log(myArray); // [ 'apple', 'banana', 'cherry' ]
