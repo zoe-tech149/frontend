@@ -1,0 +1,4 @@
+function findElement(arr, num) {
+  
+}
+
