@@ -5,6 +5,8 @@ function swapEnds(arr) {
 
   arr.unshift(lastElement);
   arr.push(firstElement);
+
+  return arr;
   
 }
 
