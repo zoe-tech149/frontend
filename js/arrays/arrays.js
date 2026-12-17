@@ -1,7 +1,7 @@
-// Methods|unshift
+// Methods
 
-let numbers = [1, 2, 3, 4, 5];
+let colors = ["red", "blue", "green"];
 
-numbers.unshift(0);
+colors.push("yellow");
 
-console.log(numbers); // [0, 1, 2, 3, 4, 5]
+console.log(colors); // [ 'red', 'blue', 'green', 'yellow' ]
