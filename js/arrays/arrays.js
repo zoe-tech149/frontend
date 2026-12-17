@@ -6,4 +6,6 @@ colors.push("yellow");
 
 let removedColor = colors.shift();
 
-console.log(colors); // [blue', 'green', 'yellow' ]
+colors.unshift("purple");
+
+console.log(colors); // ['purple',blue', 'green', 'yellow' ]
