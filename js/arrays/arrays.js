@@ -8,4 +8,8 @@ let removedColor = colors.shift();
 
 colors.unshift("purple");
 
-console.log(colors); // ['purple',blue', 'green', 'yellow' ]
+let lastColor = colors.pop();
+
+console.log(colors); 
+
+// ['purple',blue', 'green']
