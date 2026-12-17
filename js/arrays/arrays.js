@@ -8,5 +8,7 @@ numbers.reverse(); //[10, 30, 50, 20, 30, 10, 40]
 
 let firstIndex = numbers.indexOf(30);
 
+let lastIndex = numbers.lastIndexOf(10);
+
 console.log(numbers);
 
