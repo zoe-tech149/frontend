@@ -10,5 +10,7 @@ let firstIndex = numbers.indexOf(30);
 
 let lastIndex = numbers.lastIndexOf(10);
 
+let hasHundred = numbers.includes(100);
+
 console.log(numbers);
 
