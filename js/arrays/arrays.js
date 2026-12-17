@@ -1,16 +1,9 @@
-// Methods
+// Methods | sort()
 
-let colors = ["red", "blue", "green"];
+let fruits = ["orange", "banana", "apple"];
 
-colors.push("yellow");
+fruits.sort();
 
-let removedColor = colors.shift();
-
-colors.unshift("purple");
-
-let lastColor = colors.pop();
-
-console.log(colors); // ['purple',blue', 'green']
-console.log(removedColor); // red
-console.log(lastColor); // yellow
+console.log(fruits); 
+// ['apple', 'banana', 'orange']
 
