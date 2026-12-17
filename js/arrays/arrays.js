@@ -10,6 +10,7 @@ colors.unshift("purple");
 
 let lastColor = colors.pop();
 
-console.log(colors); 
+console.log(colors); // ['purple',blue', 'green']
+console.log(removedColor); // red
+console.log(lastColor); // yellow
 
-// ['purple',blue', 'green']
