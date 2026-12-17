@@ -1,9 +1,9 @@
 // Methods | sort()
 
-let fruits = ["orange", "banana", "apple"];
+let numbers = [1, 2, 3, 4, 5];
 
-fruits.sort();
+numbers.reverse();
 
-console.log(fruits); 
-// ['apple', 'banana', 'orange']
+console.log(numbers); 
+// [5, 4, 3, 2, 1]
 
