@@ -1,9 +1,8 @@
-// Methods | reverse()
+// Methods | indexOf()
 
-let numbers = [1, 2, 3, 4, 5];
+let numbers = [10, 20, 30, 40, 50, 30];
 
-numbers.reverse();
+let index = numbers.indexOf(30);
 
-console.log(numbers); 
-// [5, 4, 3, 2, 1]
+console.log(index); // 2
 
