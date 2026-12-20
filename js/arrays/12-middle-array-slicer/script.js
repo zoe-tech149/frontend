@@ -5,6 +5,6 @@ function getMiddleSlice(arr) {
   if (arr.length % 2 === 0) {
     return arr.slice(middleIndex - 1, middleIndex + 1);
   } else {
-    
+    return arr.slice(middleIndex - 1, middleIndex + 2);
   }
 }
