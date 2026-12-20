@@ -12,3 +12,5 @@ function countDigits(str) {
   return digits;
 }
 
+console.log(countDigits("hello123world"));
+
