@@ -4,11 +4,14 @@ function countP(text) {
 
   for (const char of text) {
 
-    if ("p".includes(char.toLowerCase())) {
+    if (char.toLowerCase() === "p") {
       pCounter++;
     }
   }
   
   return pCounter;
 }
+
+console.log(countP("apple pie"));
+
 
