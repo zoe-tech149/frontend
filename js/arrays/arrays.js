@@ -1,5 +1,5 @@
-let numbers = [10, 20, 30, 40, 50]
+let numbers = [1, 2, 3, 4, 5];
 
-console.log(numbers.slice(1, 4));
+console.log(numbers.slice(2, 2));
 
-// [ 20, 30, 40]
+// []
