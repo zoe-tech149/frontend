@@ -1,7 +1,6 @@
-let arr1 = [1, 2];
-let arr2 = [3, 4];
-let combined = arr1.concat(arr2);
+let fruits = ["apple", "banana", "orange"];
+let joined = fruits.join(", ");
 
-console.log(combined);
+console.log(joined);
 
-// Output: [1, 2, 3, 4]
+// Output: apple, banana, orange
