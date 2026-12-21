@@ -1,8 +1,10 @@
-let text = "apple,banana,orange";
-let result = text.split(",");
-console.log(result); 
-// Output: ["apple", "banana", "orange"]
+let numbers = [1, 2, 3, 4, 5];
 
-let limited = text.split(",", 2);
-console.log(limited);
-// Output: ["apple", "banana"]
+console.log(numbers.concat([6, 7, 8]));
+
+console.log(numbers.concat([6, 7, 8]).join(","));
+
+console.log(numbers.slice(0, 3));
+
+numbers.splice(1, 1, 99);
+console.log(numbers);
