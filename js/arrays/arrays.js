@@ -1,6 +1,8 @@
-let numbers = [1, 2, 3, 4, 5];
-let removed = numbers.splice(2, 2, 6, 7);
+let text = "apple,banana,orange";
+let result = text.split(",");
+console.log(result); 
+// Output: ["apple", "banana", "orange"]
 
-console.log(numbers); // Output: [1, 2, 6, 7, 5]
-
-console.log(removed); // Output: [3, 4]
+let limited = text.split(",", 2);
+console.log(limited);
+// Output: ["apple", "banana"]
