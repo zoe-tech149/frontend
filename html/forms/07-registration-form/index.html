@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  
+  <head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Registration form</title>
+    
+  </head>
+  
+  <body>
+
+    <form>
+
+      <label for="username">
+        Username:
+      </label>
+      <input type="text" name="username" id="username" placeholder="Enter your username"> <br />
+      
+      <label for="email">
+        Email:
+      </label>
+      <input type="email" name="email" id="email" placeholder="Enter your email"> <br />
+      
+      <label for="userpassword">
+        Password:
+      </label>
+      <input type="password" name="userpassword" id="userpassword" placeholder="Enter your password"> <br />
+
+      <p>User Type: </p>
+
+      <input type="radio" name="usertype" id="student" value="student" />
+      <label for="student">Student</label> <br />
+      
+      <input type="radio" name="usertype" id="teacher" value="teacher" />
+      <label for="teacher">Teacher</label>
+
+      <p>Interests: </p>
+
+      <input type="checkbox" name="interests" id="sports" value="sports" />
+      <label for="sports">Sports</label> <br />
+
+      <input type="checkbox" name="interests" id="music" value="music" />
+      <label for="music">Music</label> <br />
+
+      <input type="checkbox" name="interests" id="technology" value="technology" />
+      <label for="technology">Technology</label> <br />
+
+      <br />
+
+      <button type="submit">Sign Up</button>
+      <button type="reset">Clear</button>
+      
+    </form>
+  
+  </body>
+  
+</html>
