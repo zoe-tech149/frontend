@@ -7,21 +7,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Box Model | width and height</title>
+    <title>Box Model - box-sizing </title>
 
     <style>
 
       .box1 {
-        width: 200px;
-        height: 150px;
+        width: 300px;
+        height: 200px;
+        padding: 20px;
         background-color: #639;
-        border: 1px solid black;
+        border: 5px solid black;
+        box-sizing: content-box;
       }
       .box2 {
-        width: 50%;
-        height: 100px;
+        width: 300px;
+        height: 200px;
+        padding: 20px;
         background-color: #AEA;
-        border: 1px solid black;
+        border: 5px solid purple;
+        box-sizing: border-box;
       }
       
     </style>
