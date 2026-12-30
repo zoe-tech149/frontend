@@ -83,15 +83,17 @@ const products = [
 
 const menuProducts = document.querySelector(".menu-products");
 
-function renderProducts() {
+const menuFilters = document.querySelector(".menu-filters");
+
+function renderProducts(productsToRender) {
 
 let productCard = "";
 
 menuProducts.innerHTML = "";
 
-for (let i = 0; i < products.length; i++) {
+for (let i = 0; i < productsToRender.length; i++) {
   
-  let product = products[i]; 
+  let product = productsToRender[i]; 
 
   let availabilityLabel;
 
@@ -117,5 +119,4 @@ menuProducts.innerHTML = productCard;
 
 }
 
-renderProducts();
-renderProducts();
+renderProducts(products);
