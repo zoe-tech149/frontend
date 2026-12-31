@@ -85,6 +85,8 @@ const menuProducts = document.querySelector(".menu-products");
 
 const menuFilters = document.querySelector(".menu-filters");
 
+
+// RENDER PRODUCTS
 function renderProducts(productsToRender) {
 
 let productCard = "";
@@ -121,6 +123,23 @@ menuProducts.innerHTML = productCard;
 
 renderProducts(products);
 
+// FILTER PRODUCTS
+function filterProducts() {
+  
+  let filteredProducts;
+
+  if (selectedCategory === "All") {
+    filteredProducts = products;
+  } else {
+    filteredProducts = products.filter(product => {
+      return product.category === selectedCategory;
+    });
+  }
+
+  return filteredProducts ;
+}
+
+// HANDLE CATEGORY SELECTION
 let selectedCategory = "All";
 
 menuFilters.addEventListener("click", (event) => {
@@ -133,4 +152,5 @@ menuFilters.addEventListener("click", (event) => {
 
   selectedCategory = clickedButton.dataset.category;
 
+  renderProducts(filterProducts());
 })
