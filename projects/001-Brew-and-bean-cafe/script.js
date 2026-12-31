@@ -100,7 +100,7 @@ for (let i = 0; i < productsToRender.length; i++) {
   let availabilityLabel;
 
   if (product.available === true) {
-    availabilityLabel = "available";
+    availabilityLabel = "Available";
   } else {
     availabilityLabel = "Currently unavailable";
   }
@@ -124,19 +124,14 @@ menuProducts.innerHTML = productCard;
 renderProducts(products);
 
 // FILTER PRODUCTS
-function filterProducts() {
+function filterProducts(selectedCategory) {
   
-  let filteredProducts;
-
   if (selectedCategory === "All") {
-    filteredProducts = products;
-  } else {
-    filteredProducts = products.filter(product => {
-      return product.category === selectedCategory;
-    });
-  }
-
-  return filteredProducts ;
+    return products;
+  } 
+  
+  return products.filter(product => product.category === selectedCategory);
+  
 }
 
 // HANDLE CATEGORY SELECTION
@@ -152,5 +147,5 @@ menuFilters.addEventListener("click", (event) => {
 
   selectedCategory = clickedButton.dataset.category;
 
-  renderProducts(filterProducts());
+  renderProducts(filterProducts(selectedCategory));
 })
