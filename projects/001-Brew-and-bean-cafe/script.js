@@ -147,5 +147,18 @@ menuFilters.addEventListener("click", (event) => {
 
   selectedCategory = clickedButton.dataset.category;
 
+  const categoryButtons =
+  menuFilters.querySelectorAll("[data-category]");
+
+  for (let i = 0; i < categoryButtons.length; i++) {
+
+  if (categoryButtons[i] === clickedButton) {
+    categoryButtons[i].setAttribute("aria-pressed", "true");
+  } else {
+    categoryButtons[i].setAttribute("aria-pressed", "false");
+  }
+
+}
+
   renderProducts(filterProducts(selectedCategory));
 })
