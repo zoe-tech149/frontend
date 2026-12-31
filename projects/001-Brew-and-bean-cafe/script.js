@@ -120,3 +120,17 @@ menuProducts.innerHTML = productCard;
 }
 
 renderProducts(products);
+
+let selectedCategory = "All";
+
+menuFilters.addEventListener("click", (event) => {
+
+  const clickedButton = event.target.closest("[data-category]");
+
+  if (!clickedButton) {
+    return;
+  }
+
+  selectedCategory = clickedButton.dataset.category;
+
+})
