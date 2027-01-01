@@ -1,9 +1,9 @@
-let numbers = [1, 2, 3];
+let numbers = [1, 2, 3, 4, 5];
 
-let doubled = numbers.map(num => num * 2);
+let evenNumbers = numbers.filter(num => num % 2 === 0);
 
 // new array
-console.log(doubled); // [ 2, 4, 6 ]
+console.log(evenNumbers); // [ 2, 4]
 
 // original array
-console.log(numbers); // [ 1, 2, 3 ]
+console.log(numbers); // [ 1, 2, 3, 4, 5]
