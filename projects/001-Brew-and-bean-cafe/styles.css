@@ -187,6 +187,60 @@ body {
     color: #a33d35;
 }
 
+.contact-section {
+    background-color: #f7f2e9;
+    padding: 64px 24px;
+}
+
+.contact-details {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.detail h3 {
+    color: #49352a;
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.detail p {
+    color: #795b45;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.detail a {
+    color: #795b45;
+    text-decoration: none;
+}
+
+.detail a:hover {
+    color: #a36b43;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .contact-details {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+.footer {
+    background-color: #49352a;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
 /* Tablet */
 @media (max-width: 768px) {
     .menu-products {
