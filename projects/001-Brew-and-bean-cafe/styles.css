@@ -1,0 +1,19 @@
+
+.menu-filters {
+  display: flex;
+  gap: 12px;
+}
+
+.menu-filters button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 24px;
+  background-color: #f1e8dc;
+  color: #49352a;
+  cursor: pointer;
+}
+
+.menu-filters button[aria-pressed="true"] {
+  background-color: #49352a;
+  color: #ffffff;
+}
