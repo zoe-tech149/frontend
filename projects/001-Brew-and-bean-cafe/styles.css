@@ -1,6 +1,7 @@
 
 .menu-filters {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
@@ -74,3 +75,17 @@
   color: #a33d35;
 }
 
+
+/* Tablet */
+@media (max-width: 768px) {
+  .menu-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .menu-products {
+    grid-template-columns: 1fr;
+  }
+}
