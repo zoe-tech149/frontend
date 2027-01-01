@@ -1,10 +1,9 @@
-let numbers = [1, 2, 3, 4, 5];
+let numbers = [1, 2, 3];
 
-console.log(numbers.concat([6, 7, 8]));
+let doubled = numbers.map(num => num * 2);
 
-console.log(numbers.concat([6, 7, 8]).join(","));
+// new array
+console.log(doubled); // [ 2, 4, 6 ]
 
-console.log(numbers.slice(0, 3));
-
-numbers.splice(1, 1, 99);
-console.log(numbers);
+// original array
+console.log(numbers); // [ 1, 2, 3 ]
