@@ -110,7 +110,9 @@ for (let i = 0; i < productsToRender.length; i++) {
       <img src="${product.image}" alt="${product.name}">
       <h3>${product.name}</h3>
       <p>R${product.price}</p>
-      <p>${availabilityLabel}</p>
+      <p class="product-availability ${product.available ? 'available' : 'unavailable'}">
+        ${availabilityLabel}
+      </p>
       <p>${product.description}</p>
     </article>
   `;
