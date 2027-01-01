@@ -1,9 +1,8 @@
-let numbers = [1, 2, 3, 4, 5];
+const numbers = [1, 2, 3, 4];
 
-let evenNumbers = numbers.filter(num => num % 2 === 0);
+const sum = numbers.reduce((acc, num) => {
+    return acc + num;
+}, 0);
 
-// new array
-console.log(evenNumbers); // [ 2, 4]
-
-// original array
-console.log(numbers); // [ 1, 2, 3, 4, 5]
+console.log(sum); // 10
+console.log(numbers); // [1, 2, 3, 4] (original stays intact)
