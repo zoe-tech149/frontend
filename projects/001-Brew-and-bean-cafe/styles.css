@@ -157,13 +157,13 @@ body {
     margin: 16px 0 8px;
 }
 
-.product-card p:first-of-type {
+.product-price {
     color: #8b5e3c;
     font-size: 17px;
     font-weight: bold;
 }
 
-.product-card p:last-of-type {
+.product-description {
     color: #77716b;
     font-size: 14px;
     line-height: 1.6;
@@ -220,6 +220,10 @@ body {
 .detail a:hover {
     color: #a36b43;
     text-decoration: underline;
+}
+
+address {
+    font-style: normal;
 }
 
 @media (max-width: 600px) {
